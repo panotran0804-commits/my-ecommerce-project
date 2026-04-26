@@ -1,0 +1,238 @@
+/* project.css - External stylesheet for the website */
+
+/* Body styles */
+body {
+    font-family: Arial, sans-serif; /* Clean, readable font */
+    margin: 0; /* Remove default margin */
+    padding: 0; /* Remove default padding */
+    background-color: #f4f4f4; /* Light gray background */
+    color: #333; /* Dark text for readability */
+    line-height: 1.6; /* Improve line spacing */
+}
+
+/* Header styles */
+header {
+    background-color: #333; /* Dark background */
+    color: white; /* White text */
+    text-align: center; /* Center the title */
+    padding: 1rem; /* Add padding */
+}
+
+/* Navigation styles */
+nav ul {
+    list-style: none; /* Remove bullet points */
+    padding: 0; /* Remove padding */
+    margin: 0; /* Remove margin */
+    display: flex; /* Use flexbox for horizontal layout */
+    justify-content: center; /* Center the links */
+    background-color: #444; /* Slightly lighter dark background */
+}
+
+nav li {
+    margin: 0; /* Remove margin */
+}
+
+nav a {
+    display: block; /* Make links block-level for better click area */
+    padding: 1rem; /* Add padding */
+    color: white; /* White text */
+    text-decoration: none; /* Remove underline */
+    transition: background-color 0.3s; /* Smooth hover effect */
+}
+
+nav a:hover {
+    background-color: #555; /* Lighter background on hover */
+}
+
+/* Main content styles */
+main {
+    max-width: 800px; /* Limit width for readability */
+    margin: 0 auto; /* Center the content */
+    padding: 2rem; /* Add padding */
+    background-color: white; /* White background for content */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Section styles */
+section {
+    margin-bottom: 2rem; /* Space between sections */
+}
+
+/* Footer styles */
+footer {
+    background-color: #333; /* Dark background */
+    color: white; /* White text */
+    text-align: center; /* Center the text */
+    padding: 1rem; /* Add padding */
+}
+
+/* Table styling */
+table {
+    width: 90%;
+    margin: 2em auto;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    color: #333;
+}
+
+thead th {
+    background-color: #444;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #eef2f7;
+    transition: background-color 0.2s ease-in-out;
+}
+
+table caption {
+    caption-side: top;
+    text-align: left;
+    font-weight: 700;
+    margin-bottom: 0.75em;
+    color: #222;
+}
+
+/* Responsive table */
+@media (max-width: 760px) {
+    main {
+        padding: 1rem;
+    }
+
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table caption {
+        font-size: 0.95rem;
+    }
+}
+
+/* Responsive design for mobile */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column; /* Stack navigation vertically on small screens */
+    }
+
+    main {
+        padding: 1rem; /* Reduce padding on small screens */
+    }
+}
+
+/* Product and cart page styles */
+.hero {
+    text-align: center;
+    padding: 1.5rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.item {
+    background-color: #fbfbfb;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product-details {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.product-details h3 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.product-details p {
+    margin: 0;
+}
+
+.price {
+    font-weight: 700;
+    color: #222;
+}
+
+.item form {
+    margin-top: auto;
+}
+
+.item input[type="submit"],
+.checkout-link {
+    display: inline-block;
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #333;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.item input[type="submit"]:hover,
+.checkout-link:hover {
+    background-color: #555;
+}
+
+.cart-note {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.checkout-link {
+    margin-top: 1rem;
+}
+
+@media (max-width: 900px) {
+    .product-list {
+        grid-template-columns: repeat(2, minmax(220px, 1fr));
+    }
+}
+
+@media (max-width: 660px) {
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 1rem 0;
+    }
+}

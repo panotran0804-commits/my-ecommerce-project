@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - My Website</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Website</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <h2>Shop Simple, High-Quality Items</h2>
+            <p>Choose your products and add them to your cart for quick checkout.</p>
+        </section>
+
+        <section class="product-list" aria-label="Featured products">
+            <article class="item">
+                <img src="images/product1.jpg" alt="Classic notebook with blue cover" width="400" height="300">
+                <div class="product-details">
+                    <h3>Classic Notebook</h3>
+                    <p>Softcover notebook with 100 lined pages for notes, lists, and ideas.</p>
+                    <p class="price">$12.00</p>
+                    <form method="post" action="cart.html">
+                        <input type="hidden" name="product" value="Classic Notebook">
+                        <input type="submit" value="Add to Cart">
+                    </form>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="images/product2.jpg" alt="Minimal desk planner for weekly planning" width="400" height="300">
+                <div class="product-details">
+                    <h3>Desk Planner</h3>
+                    <p>Weekly planner with clean layout to keep your schedule organized.</p>
+                    <p class="price">$18.00</p>
+                    <form method="post" action="cart.html">
+                        <input type="hidden" name="product" value="Desk Planner">
+                        <input type="submit" value="Add to Cart">
+                    </form>
+                </div>
+            </article>
+
+            <article class="item">
+                <img src="images/product3.jpg" alt="Premium pen set in gift box" width="400" height="300">
+                <div class="product-details">
+                    <h3>Premium Pen Set</h3>
+                    <p>Set of three smooth-writing pens with durable ink for everyday use.</p>
+                    <p class="price">$15.00</p>
+                    <form method="post" action="cart.html">
+                        <input type="hidden" name="product" value="Premium Pen Set">
+                        <input type="submit" value="Add to Cart">
+                    </form>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 My Website. All rights reserved.</p>
+    </footer>
+</body>
+</html>
